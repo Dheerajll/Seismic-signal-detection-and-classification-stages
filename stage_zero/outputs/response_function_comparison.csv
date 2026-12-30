@@ -1,0 +1,7 @@
+channel,source,epoch_start,epoch_end,max_relative_complex_difference,max_phase_difference_deg
+BHE,response/kkn_all_response_epochs.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15
+BHN,response/kkn_all_response_epochs.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15
+BHZ,response/kkn_all_response_epochs.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15
+BHE,response/kkn_stage0_response.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15
+BHN,response/kkn_stage0_response.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15
+BHZ,response/kkn_stage0_response.xml,2016-05-22T00:00:00.000000Z,None,1.1122885660860711e-16,1.2781552318723982e-15

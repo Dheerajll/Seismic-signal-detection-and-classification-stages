@@ -1,0 +1,3 @@
+partition,blocks,nominal_s,joint_available_s,joint_missing_s,availability_percent
+calibration,9,10886400.0,10886132.96,267.04,99.997547
+report_only,9,10886400.0,10881869.98,4530.02,99.958388

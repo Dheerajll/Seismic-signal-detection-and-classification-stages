@@ -1,0 +1,10 @@
+{
+  "partition": "calibration",
+  "start_utc": "2022-12-05",
+  "end_utc_exclusive": "2022-12-19",
+  "nominal_s": 1209600.0,
+  "joint_available_s": 1209530.0,
+  "joint_missing_s": 70.0,
+  "availability_percent": 99.99421296296296,
+  "evidence": "header-based"
+}

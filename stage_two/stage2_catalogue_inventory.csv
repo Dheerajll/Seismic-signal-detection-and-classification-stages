@@ -1,0 +1,3 @@
+event_id,origin_ms_utc,magnitude,magnitude_type,latitude,longitude,season,block_start,url
+us6000iw2g,1666174115308,4.2,mb,27.8248,86.0362,transition,2022-10-10,https://earthquake.usgs.gov/earthquakes/eventpage/us6000iw2g
+us6000iut9,1666171360123,4.9,mb,27.894,86.0386,transition,2022-10-10,https://earthquake.usgs.gov/earthquakes/eventpage/us6000iut9

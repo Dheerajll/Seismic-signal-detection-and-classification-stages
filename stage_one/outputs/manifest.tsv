@@ -1,0 +1,2 @@
+channel	start_utc	end_utc_exclusive	units	sample_rate_hz	npts	filter	miniseed	provenance	response_sha256	miniseed_sha256
+NK.KKN..BHZ	2020-12-07T00:00:00.000000Z	2020-12-07T00:30:00.000000Z	m/s	50.0	90000	C	outputs/pilot_readback/kkn_20201207_bhz_filter_c.mseed	outputs/pilot_readback/kkn_20201207_bhz_filter_c.json	69e32a96fd03ffd04ec86bc028fbc1162bf332be0382874b7afb554b4e49d2c0	3b5c741770c042428491ad7f7daf28a2d91a61a61fa8c7e483cf6b775f69e239

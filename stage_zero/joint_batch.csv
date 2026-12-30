@@ -1,0 +1,17 @@
+partition,start,pattern
+calibration,2020-07-06,response/cal_block_5/*.mseed
+calibration,2021-08-09,response/cal_block_2/*.mseed
+calibration,2022-06-13,response/cal_block_8/*.mseed
+calibration,2024-07-08,response/cal_block_6/*.mseed
+calibration,2020-12-07,response/cal_block_7/*.mseed
+calibration,2021-01-11,response/cal_block_1/*.mseed
+calibration,2022-02-07,response/cal_block_3/*.mseed
+calibration,2022-12-05,response/cal_block_9/*.mseed
+report_only,2020-08-10,response/report_only_block_9/*.mseed
+report_only,2021-07-12,response/report_only_block_3/*.mseed
+report_only,2022-08-08,response/report_only_block_1/*.mseed
+report_only,2024-09-09,response/report_only_block_7/*.mseed
+report_only,2021-12-06,response/report_only_block_6/*.mseed
+report_only,2022-01-10,response/report_only_block_2/*.mseed
+report_only,2023-02-06,response/report_only_block_4/*.mseed
+report_only,2024-12-02,response/report_only_block_5/*.mseed

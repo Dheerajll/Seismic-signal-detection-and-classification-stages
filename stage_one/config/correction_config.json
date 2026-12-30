@@ -1,0 +1,17 @@
+{
+  "status": "provisional",
+  "decision_id": "D-017",
+  "station": "NK.KKN",
+  "channels": ["BHZ", "BHN", "BHE"],
+  "expected_sample_rate_hz": 50.0,
+  "response_file": "../stage_zero/response/kkn_all_response_epochs.xml",
+  "output": "VEL",
+  "output_units": "m/s",
+  "filter": "C",
+  "pre_filt_hz": [0.005, 0.02, 15, 20],
+  "water_level": null,
+  "zero_mean": true,
+  "taper": true,
+  "taper_fraction": 0.05,
+  "encoding": "FLOAT64"
+}

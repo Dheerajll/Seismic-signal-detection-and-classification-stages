@@ -1,0 +1,80 @@
+[
+  {
+    "channel": "NK.KKN..BHE",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_stage0_response.xml",
+    "source_sha256": "2086b5c4e1ae439e79846eba647735e91be16a59983f2811f2b3626efbe88e52"
+  },
+  {
+    "channel": "NK.KKN..BHN",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_stage0_response.xml",
+    "source_sha256": "2086b5c4e1ae439e79846eba647735e91be16a59983f2811f2b3626efbe88e52"
+  },
+  {
+    "channel": "NK.KKN..BHZ",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_stage0_response.xml",
+    "source_sha256": "2086b5c4e1ae439e79846eba647735e91be16a59983f2811f2b3626efbe88e52"
+  },
+  {
+    "channel": "NK.KKN..BHE",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_all_response_epochs.xml",
+    "source_sha256": "69e32a96fd03ffd04ec86bc028fbc1162bf332be0382874b7afb554b4e49d2c0"
+  },
+  {
+    "channel": "NK.KKN..BHN",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_all_response_epochs.xml",
+    "source_sha256": "69e32a96fd03ffd04ec86bc028fbc1162bf332be0382874b7afb554b4e49d2c0"
+  },
+  {
+    "channel": "NK.KKN..BHZ",
+    "epoch_start_utc": "2016-05-22T00:00:00.000000Z",
+    "epoch_end_utc": null,
+    "sample_rate_hz": 50.0,
+    "input_units": "m/s",
+    "output_units": "counts",
+    "sensitivity": 636672000.0,
+    "reference_frequency_hz": 0.05,
+    "response_stages": 15,
+    "source_path": "response/kkn_all_response_epochs.xml",
+    "source_sha256": "69e32a96fd03ffd04ec86bc028fbc1162bf332be0382874b7afb554b4e49d2c0"
+  }
+]

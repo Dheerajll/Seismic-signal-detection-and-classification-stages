@@ -1,0 +1,4 @@
+method,reference_padding_s,comparison_padding_s,match_tolerance_s,reference_count,comparison_count,matched_count,unmatched_480_count,unmatched_960_count,max_absolute_start_shift_s,mean_absolute_start_shift_s
+A,480.0,960.0,2.0,1930,1930,1930,0,0,0.0,0.0
+B,480.0,960.0,2.0,711,711,711,0,0,0.0,0.0
+C,480.0,960.0,2.0,2022,2022,2022,0,0,0.0,0.0

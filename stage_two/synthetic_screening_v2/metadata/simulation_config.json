@@ -1,0 +1,630 @@
+{
+  "title": "Synthetic screening dataset for slope-collapse detection at NK.KKN",
+  "purpose": "Initial screening of poor STA/LTA detector settings only; final settings require approved real KKN calibration data.",
+  "mode": "full",
+  "generated_utc": "2026-12-28T14:41:47.653204Z",
+  "fs_hz": 50.0,
+  "duration_s": 600.0,
+  "npts": 30000,
+  "units": "m/s (ground velocity)",
+  "format": "MiniSEED (FLOAT32 encoding, reclen 4096)",
+  "synthetic_station": {
+    "network": "XX",
+    "station": "SKKN",
+    "location": "00",
+    "channels": [
+      "BHZ",
+      "BHN",
+      "BHE"
+    ]
+  },
+  "kkn_reference_metadata": {
+    "network": "NK",
+    "station": "KKN",
+    "name": "Kakani, Nepal",
+    "latitude": 27.8,
+    "longitude": 85.279,
+    "elevation_m": 2042.0,
+    "sensor": "Guralp CMG-3T",
+    "sample_rate_hz": 50.0,
+    "channels": {
+      "BHZ": {
+        "azimuth": 0.0,
+        "dip": -90.0
+      },
+      "BHN": {
+        "azimuth": 0.0,
+        "dip": 0.0
+      },
+      "BHE": {
+        "azimuth": 90.0,
+        "dip": 0.0
+      }
+    },
+    "scale": 636672000.0,
+    "scale_freq_hz": 0.05,
+    "scale_units": "m/s",
+    "verified_source": "EarthScope FDSN station service",
+    "verified_date": "2026-12-28",
+    "note": "Reference only. All waveforms here are synthetic (XX.SKKN); no real KKN recordings were accessed."
+  },
+  "snr": {
+    "band_hz": [
+      1.0,
+      8.0
+    ],
+    "definition": "20log10(RMS_signal_window / RMS_noise_reference_window), zero-phase Butterworth order 4",
+    "noise_reference_window_s": [
+      20.0,
+      120.0
+    ],
+    "levels_db": [
+      -6.0,
+      0.0,
+      6.0
+    ]
+  },
+  "distance_groups_km": {
+    "near": [
+      5,
+      30
+    ],
+    "regional": [
+      30,
+      150
+    ]
+  },
+  "path_model": {
+    "vp_m_s": 5800.0,
+    "vs_m_s": 3400.0,
+    "rho_kg_m3": 2700.0,
+    "Q": "150.0 f^0.6",
+    "spreading": "1/R to 50 km then 1/sqrt(R*50km) (EQ); 1/sqrt(R_km) with anelastic term (SC)"
+  },
+  "models": {
+    "earthquake": "stochastic_point_source_Brune_Boore2003_v1",
+    "slope_collapse": "hybrid_singleforce_LP_plus_statistical_HF_v1",
+    "noise": "psd_shaped_ambient_noise_v1"
+  },
+  "valid_frequency_ranges": {
+    "earthquake": "~0.3-20 Hz (stochastic, kappa-limited)",
+    "slope_collapse_LP": "<~0.1 Hz (physical single force)",
+    "slope_collapse_HF": "1-18 Hz statistical approximation; 1-8 Hz amplitude/distance uncertain by factor >=5",
+    "noise": "0.01-20 Hz"
+  },
+  "base_seed": 20261228,
+  "seed_derivation": "np.random.SeedSequence(base_seed).spawn(48), plan order",
+  "noise_categories": {
+    "quiet": {
+      "micro": 0.8,
+      "cult": 0.3,
+      "wind": 0.4,
+      "modulate": false
+    },
+    "strong": {
+      "micro": 1.4,
+      "cult": 2.2,
+      "wind": 1.8,
+      "modulate": false
+    },
+    "changing": {
+      "micro": 1.0,
+      "cult": 1.0,
+      "wind": 1.0,
+      "modulate": true
+    },
+    "disturbance": {
+      "micro": 0.9,
+      "cult": 0.6,
+      "wind": 0.7,
+      "modulate": false
+    }
+  },
+  "plan": [
+    {
+      "recording_id": "EQ01",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": -6.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 1215072270,
+      "start_time": "2026-12-28T00:00:00.000000Z"
+    },
+    {
+      "recording_id": "EQ02",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": -6.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 1081271297,
+      "start_time": "2026-12-28T00:15:00.000000Z"
+    },
+    {
+      "recording_id": "EQ03",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": 0.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 2888512335,
+      "start_time": "2026-12-28T00:30:00.000000Z"
+    },
+    {
+      "recording_id": "EQ04",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": 0.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 3168169874,
+      "start_time": "2026-12-28T00:45:00.000000Z"
+    },
+    {
+      "recording_id": "EQ05",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": 6.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 1421168891,
+      "start_time": "2026-12-28T01:00:00.000000Z"
+    },
+    {
+      "recording_id": "EQ06",
+      "cls": "earthquake",
+      "distance_group": "near",
+      "target_snr_db": 6.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 538505354,
+      "start_time": "2026-12-28T01:15:00.000000Z"
+    },
+    {
+      "recording_id": "EQ07",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": -6.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 2113422414,
+      "start_time": "2026-12-28T01:30:00.000000Z"
+    },
+    {
+      "recording_id": "EQ08",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": -6.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 2290758952,
+      "start_time": "2026-12-28T01:45:00.000000Z"
+    },
+    {
+      "recording_id": "EQ09",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": 0.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 1505228338,
+      "start_time": "2026-12-28T02:00:00.000000Z"
+    },
+    {
+      "recording_id": "EQ10",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": 0.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 2814538948,
+      "start_time": "2026-12-28T02:15:00.000000Z"
+    },
+    {
+      "recording_id": "EQ11",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": 6.0,
+      "scenario": 1,
+      "onset_style": "",
+      "seed": 3141165520,
+      "start_time": "2026-12-28T02:30:00.000000Z"
+    },
+    {
+      "recording_id": "EQ12",
+      "cls": "earthquake",
+      "distance_group": "regional",
+      "target_snr_db": 6.0,
+      "scenario": 2,
+      "onset_style": "",
+      "seed": 2738138114,
+      "start_time": "2026-12-28T02:45:00.000000Z"
+    },
+    {
+      "recording_id": "SC01",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": -6.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 126703238,
+      "start_time": "2026-12-28T03:00:00.000000Z"
+    },
+    {
+      "recording_id": "SC02",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": -6.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 341988555,
+      "start_time": "2026-12-28T03:15:00.000000Z"
+    },
+    {
+      "recording_id": "SC03",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": 0.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 1525637240,
+      "start_time": "2026-12-28T03:30:00.000000Z"
+    },
+    {
+      "recording_id": "SC04",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": 0.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 607940270,
+      "start_time": "2026-12-28T03:45:00.000000Z"
+    },
+    {
+      "recording_id": "SC05",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": 6.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 65812780,
+      "start_time": "2026-12-28T04:00:00.000000Z"
+    },
+    {
+      "recording_id": "SC06",
+      "cls": "slope_collapse",
+      "distance_group": "near",
+      "target_snr_db": 6.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 62398203,
+      "start_time": "2026-12-28T04:15:00.000000Z"
+    },
+    {
+      "recording_id": "SC07",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": -6.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 1059040651,
+      "start_time": "2026-12-28T04:30:00.000000Z"
+    },
+    {
+      "recording_id": "SC08",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": -6.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 2583354707,
+      "start_time": "2026-12-28T04:45:00.000000Z"
+    },
+    {
+      "recording_id": "SC09",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": 0.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 3010310118,
+      "start_time": "2026-12-28T05:00:00.000000Z"
+    },
+    {
+      "recording_id": "SC10",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": 0.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 1279416236,
+      "start_time": "2026-12-28T05:15:00.000000Z"
+    },
+    {
+      "recording_id": "SC11",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": 6.0,
+      "scenario": 1,
+      "onset_style": "sudden",
+      "seed": 701373610,
+      "start_time": "2026-12-28T05:30:00.000000Z"
+    },
+    {
+      "recording_id": "SC12",
+      "cls": "slope_collapse",
+      "distance_group": "regional",
+      "target_snr_db": 6.0,
+      "scenario": 2,
+      "onset_style": "gradual",
+      "seed": 2231183426,
+      "start_time": "2026-12-28T05:45:00.000000Z"
+    },
+    {
+      "recording_id": "NQ01",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 1,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 1403465519,
+      "start_time": "2026-12-28T06:00:00.000000Z"
+    },
+    {
+      "recording_id": "NQ02",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 2,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 4027827533,
+      "start_time": "2026-12-28T06:15:00.000000Z"
+    },
+    {
+      "recording_id": "NQ03",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 3,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 3474315331,
+      "start_time": "2026-12-28T06:30:00.000000Z"
+    },
+    {
+      "recording_id": "NQ04",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 4,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 3681999683,
+      "start_time": "2026-12-28T06:45:00.000000Z"
+    },
+    {
+      "recording_id": "NQ05",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 5,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 448037224,
+      "start_time": "2026-12-28T07:00:00.000000Z"
+    },
+    {
+      "recording_id": "NQ06",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 6,
+      "onset_style": "",
+      "noise_category": "quiet",
+      "seed": 2696189030,
+      "start_time": "2026-12-28T07:15:00.000000Z"
+    },
+    {
+      "recording_id": "NS01",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 1,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 1065040563,
+      "start_time": "2026-12-28T07:30:00.000000Z"
+    },
+    {
+      "recording_id": "NS02",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 2,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 1274231459,
+      "start_time": "2026-12-28T07:45:00.000000Z"
+    },
+    {
+      "recording_id": "NS03",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 3,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 1280078085,
+      "start_time": "2026-12-28T08:00:00.000000Z"
+    },
+    {
+      "recording_id": "NS04",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 4,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 2815392791,
+      "start_time": "2026-12-28T08:15:00.000000Z"
+    },
+    {
+      "recording_id": "NS05",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 5,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 3558574874,
+      "start_time": "2026-12-28T08:30:00.000000Z"
+    },
+    {
+      "recording_id": "NS06",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 6,
+      "onset_style": "",
+      "noise_category": "strong",
+      "seed": 2190646173,
+      "start_time": "2026-12-28T08:45:00.000000Z"
+    },
+    {
+      "recording_id": "NC01",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 1,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 3373532430,
+      "start_time": "2026-12-28T09:00:00.000000Z"
+    },
+    {
+      "recording_id": "NC02",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 2,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 2889869254,
+      "start_time": "2026-12-28T09:15:00.000000Z"
+    },
+    {
+      "recording_id": "NC03",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 3,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 2140212781,
+      "start_time": "2026-12-28T09:30:00.000000Z"
+    },
+    {
+      "recording_id": "NC04",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 4,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 2120425384,
+      "start_time": "2026-12-28T09:45:00.000000Z"
+    },
+    {
+      "recording_id": "NC05",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 5,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 672998390,
+      "start_time": "2026-12-28T10:00:00.000000Z"
+    },
+    {
+      "recording_id": "NC06",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 6,
+      "onset_style": "",
+      "noise_category": "changing",
+      "seed": 3748521495,
+      "start_time": "2026-12-28T10:15:00.000000Z"
+    },
+    {
+      "recording_id": "ND01",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 1,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 361610602,
+      "start_time": "2026-12-28T10:30:00.000000Z"
+    },
+    {
+      "recording_id": "ND02",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 2,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 2470013337,
+      "start_time": "2026-12-28T10:45:00.000000Z"
+    },
+    {
+      "recording_id": "ND03",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 3,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 3785044531,
+      "start_time": "2026-12-28T11:00:00.000000Z"
+    },
+    {
+      "recording_id": "ND04",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 4,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 1134319715,
+      "start_time": "2026-12-28T11:15:00.000000Z"
+    },
+    {
+      "recording_id": "ND05",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 5,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 1522868621,
+      "start_time": "2026-12-28T11:30:00.000000Z"
+    },
+    {
+      "recording_id": "ND06",
+      "cls": "noise",
+      "distance_group": "",
+      "target_snr_db": null,
+      "scenario": 6,
+      "onset_style": "",
+      "noise_category": "disturbance",
+      "seed": 4109769622,
+      "start_time": "2026-12-28T11:45:00.000000Z"
+    }
+  ],
+  "boundaries": "No real KKN recordings, target events or embargoed intervals accessed; existing project stages untouched."
+}

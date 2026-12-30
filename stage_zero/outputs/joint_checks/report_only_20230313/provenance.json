@@ -1,0 +1,69 @@
+{
+  "script_sha256": "d5e89ffe2ccefea48ffbccc3ccd797cf75df12deba8fcb5aa29fc1d059918cc8",
+  "sample_rate_hz": 50,
+  "timestamp_tolerance_ns": 1000,
+  "input_pattern": "response/report_only_block_8/*.mseed",
+  "sources": [
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230313.mseed",
+      "sha256": "de341acb860c4dffdaa9d5d52fccdddd55092c59fddde9d1dfdeadfd2ddb3e7d"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230314.mseed",
+      "sha256": "ee08669deb6604ab0f41192aff797d358e008add16bce08c45c920bd82449b52"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230315.mseed",
+      "sha256": "fdb187e70e94be9f258c2c88904dab216b0aa379fb1fca221247a21c1980e9b7"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230316.mseed",
+      "sha256": "284bb1ced7ef6914877412ce08ec32ff9b43a48b056b7f6da20d4e02e25a4aae"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230317.mseed",
+      "sha256": "60823b8892354e681ec6dc2e34aed0c934e281cff39c8669d3745b7cf61ff22a"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230318.mseed",
+      "sha256": "3699363c91d736d1dbfd87dd86a706e23e49900b19f82f03d6c0dc83805f2539"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230319.mseed",
+      "sha256": "258dc386d84f7cc44787dd8df787672bf99680207289a526706fac652a4113b4"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230320.mseed",
+      "sha256": "44f87ca61ad4808bfc456f1a20d52d23ff020b80021fe2cb09007333c033754d"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230321.mseed",
+      "sha256": "51aa64861046e37a242bbfb6d48ebaaa92ab4f3625f730bfe446ff9a9a5cb613"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230322.mseed",
+      "sha256": "391342858a1ccf180c852fff1af3bd27cb0292f7b174453db1ee6f958879cd09"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230323.mseed",
+      "sha256": "b3d32c59465c60fbb0b8607f637d0efd24ed826a8cb080a3e156c70c4df2fb8f"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230324.mseed",
+      "sha256": "414c25e201aa8ab36dfdede6e8db3725b8bb8a21ea57fed5ca2deb6779655805"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230325.mseed",
+      "sha256": "3ec13d2f55debe2e8efc5cf1b82fb1f312974c22529defdae4f86706595990a3"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/stage_zero/response/report_only_block_8/kkn_20230326.mseed",
+      "sha256": "7b48804ee158d7e6585f58f8eb414b626e4403e8384c0e047374f8e7b009a1d3"
+    }
+  ],
+  "limitations": [
+    "Header-based coverage only.",
+    "Waveform quality and overlapping values unverified.",
+    "Missing coverage may include unsaved source files."
+  ]
+}
