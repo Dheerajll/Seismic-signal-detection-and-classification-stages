@@ -1,0 +1,4 @@
+selection,recording_id,event_type,mean_narrow_band_coverage_pct
+low_coverage,EQ11,earthquake,13.984148757811312
+median_coverage,EQ05,earthquake,35.97889011092072
+high_coverage,SC01,slope_collapse,64.42295695570805
