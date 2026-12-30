@@ -1,0 +1,37 @@
+{
+  "config_name": "stage_two_working_detector_settings_20210112",
+  "status": "working_provisional",
+  "recording_day_utc": "2021-01-12",
+  "station": "NK.KKN",
+  "scope": "One-day synthetic injection development; tested at 0 and 6 dB.",
+  "shared": {
+    "low_hz": 0.5,
+    "high_hz": 4.0,
+    "merge_gap_s": 60.0
+  },
+  "methods": {
+    "A": {
+      "sta_s": 3.5,
+      "lta_s": 65.0,
+      "on": 2.990,
+      "off": 0.48859
+    },
+    "B": {
+      "sta_s": 4.5,
+      "lta_s": 50.0,
+      "on": 2.530,
+      "off": 0.66334
+    },
+    "C": {
+      "sta_s": 2.5,
+      "lta_s": 50.0,
+      "on": 4.485,
+      "off": 0.63929
+    }
+  },
+  "notes": [
+    "These settings are the current working baseline for further tuning, not a validated final detector configuration.",
+    "Method C STA remains 2.5 s per owner choice; 3.0 s had slightly higher coverage in the latest 60 s merge-gap run but was not selected.",
+    "Evidence is limited to synthetic injections on 2021-01-12."
+  ]
+}

@@ -20,8 +20,8 @@ import test_paired_local_injection_grid as injection
 
 
 CHANNELS = ("BHZ", "BHN", "BHE")
-SNR_VALUES_DB = (0.0, 6.0)
-MERGE_GAP_S = 30.0
+SNR_VALUES_DB = (0.0,6.0)
+MERGE_GAP_S = 60.0
 PLOT_DECIMATION = 5  # Display at 10 Hz; detection remains at 50 Hz.
 
 METHOD_COLORS = {
@@ -40,28 +40,28 @@ INJECTION_END_COLOR = "tab:brown"
 # These are development settings for this one-day comparison.
 SETTINGS = {
     "A": {
-        "sta_s": 1.5,
-        "lta_s": 60.0,
+        "sta_s": 3.5,
+        "lta_s": 65.0,
         "low_hz": 0.5,
         "high_hz": 4.0,
         "on": 2.990,
-        "off": 0.81432,
+        "off": 0.48859,
     },
     "B": {
-        "sta_s": 2.5,
-        "lta_s": 45.0,
+        "sta_s": 4.5,
+        "lta_s": 50.0,
         "low_hz": 0.5,
         "high_hz": 4.0,
         "on": 2.530,
-        "off": 0.73704,
+        "off": 0.66334,
     },
     "C": {
         "sta_s": 2.5,
-        "lta_s": 45.0,
+        "lta_s": 50.0,
         "low_hz": 0.5,
         "high_hz": 4.0,
         "on": 4.485,
-        "off": 1.06548,
+        "off": 0.63929,
     },
 }
 
