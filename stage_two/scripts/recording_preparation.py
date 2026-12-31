@@ -128,7 +128,7 @@ def _read_channel_across_files(
             str(filepath),
             starttime=window_start,
             endtime=window_end - (1.0 / sampling_rate_hz),
-            nearest_sample=False,
+            nearest_sample=True,
         )
 
         for trace in stream.select(id=channel_id):

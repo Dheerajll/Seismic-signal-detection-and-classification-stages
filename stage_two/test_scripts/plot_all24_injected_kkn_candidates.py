@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 import numpy as np
 
-
+TEST_DAY_START_UTC = "2021-01-13T00:00:00Z"
 STAGE_TWO = Path(__file__).resolve().parents[1]
 SCRIPTS = STAGE_TWO / "scripts"
 sys.path.insert(0, str(SCRIPTS))
@@ -132,7 +132,7 @@ def main():
 
     inventory = prep.read_inventory(str(prep.INVENTORY_FILE))
     prepared = prep.prepare_recording(
-        day_start_utc=grid.DAY_START_UTC,
+        day_start_utc=TEST_DAY_START_UTC,
         inventory=inventory,
         blocks=prep.load_blocks(),
         data_dir=prep.DAILY_DATA_DIR,
