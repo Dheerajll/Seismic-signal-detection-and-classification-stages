@@ -1,0 +1,69 @@
+{
+  "script_sha256": "d5e89ffe2ccefea48ffbccc3ccd797cf75df12deba8fcb5aa29fc1d059918cc8",
+  "sample_rate_hz": 50,
+  "timestamp_tolerance_ns": 1000,
+  "input_pattern": "response/cal_block_2/*.mseed",
+  "sources": [
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210809.mseed",
+      "sha256": "f4119f60fd7fbd3c00ccfc2e766c3e2f8fe00d64108644d3c566f707db297f02"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210810.mseed",
+      "sha256": "38b332c8faadcd6756d0083e395b85531d1d56fff1c44da44c20a55b60fa9593"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210811.mseed",
+      "sha256": "9d973d769dc600dfce6ed1964e598ea66d599c68a3d1b6263a5c20d48ff1c6c8"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210812.mseed",
+      "sha256": "fe11a317878f44eda9e37daa5468ee1556697c348d4454581519624bedfc7588"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210813.mseed",
+      "sha256": "80da6af22da18ff1f05a7b9d7c51bf18b9b80fc9f8e89ccab0271f150571037f"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210814.mseed",
+      "sha256": "1a8b210a7a496af647237cb527013c81ab1a01acb7c3a64413f41f81c34fc4e7"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210815.mseed",
+      "sha256": "743177550e957345cc471a367809087f552332f1d34e9ee416574da5a635bd37"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210816.mseed",
+      "sha256": "9869588c9c7ea16b7907bf113219ad94fab91368026ff2b33219db97d6b33640"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210817.mseed",
+      "sha256": "8d27917b67ca09b20ef0df60dfa73be7e23396c4b004fb5a47d3d088dc5455ed"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210818.mseed",
+      "sha256": "a9c92e2242c8b6720d861b987c5bb125bfbd7aeeff35cd6db856f00f853298f0"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210819.mseed",
+      "sha256": "aab65f58c2e18902ec82f8f0e5d7b62f534226e730d56a4fa5999534a410e393"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210820.mseed",
+      "sha256": "6c6cd770d1c201cc7606b8183d01337441900d72e06a509c5c72e05dace64939"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210821.mseed",
+      "sha256": "f71ec949cbefe4f599de38adf4edaa9e5055d709bd15e4bced7263803a56a36b"
+    },
+    {
+      "path": "/Users/dheeraj/Major project/Project stages/project_stages_clean/stage_zero/response/cal_block_2/kkn_20210822.mseed",
+      "sha256": "b5442a99b501563873831e0c0baceb9e431d917e5fbc8a7e482ddb04ce2d5602"
+    }
+  ],
+  "limitations": [
+    "Header-based coverage only.",
+    "Waveform quality and overlapping values unverified.",
+    "Missing coverage may include unsaved source files."
+  ]
+}

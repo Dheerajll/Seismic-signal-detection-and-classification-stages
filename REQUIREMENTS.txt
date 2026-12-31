@@ -1,0 +1,5 @@
+# Runtime dependencies observed in the owner's project environment (Python 3.14.2)
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+obspy==1.5.2

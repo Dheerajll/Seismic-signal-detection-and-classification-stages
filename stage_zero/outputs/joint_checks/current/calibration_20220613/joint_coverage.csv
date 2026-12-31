@@ -1,0 +1,15 @@
+partition,date_utc,nominal_s,joint_available_s,joint_missing_s
+calibration,2022-06-13,86400,86400.0,0.0
+calibration,2022-06-14,86400,86400.0,0.0
+calibration,2022-06-15,86400,86390.0,10.0
+calibration,2022-06-16,86400,86400.0,0.0
+calibration,2022-06-17,86400,86400.0,0.0
+calibration,2022-06-18,86400,86400.0,0.0
+calibration,2022-06-19,86400,86400.0,0.0
+calibration,2022-06-20,86400,86400.0,0.0
+calibration,2022-06-21,86400,86400.0,0.0
+calibration,2022-06-22,86400,86400.0,0.0
+calibration,2022-06-23,86400,86400.0,0.0
+calibration,2022-06-24,86400,86400.0,0.0
+calibration,2022-06-25,86400,86400.0,0.0
+calibration,2022-06-26,86400,86400.0,0.0

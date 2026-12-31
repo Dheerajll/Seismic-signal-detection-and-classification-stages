@@ -13,7 +13,7 @@ SCRIPTS_DIR = STAGE_TWO / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import recording_preparation as prep
-import test_paired_local_injection_grid as injection
+import run_paired_local_injection_grid as injection
 
 
 CHANNELS = ("BHZ", "BHN", "BHE")

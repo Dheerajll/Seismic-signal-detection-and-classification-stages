@@ -54,7 +54,7 @@ OUTPUT_DIR = STAGE_TWO / "outputs" / "recording_preparation"
 
 sys.path.insert(0, str(STAGE_ONE_SCRIPTS))
 
-from test_time_protection import check_window, load_blocks, utc
+from time_protection import check_window, load_blocks, utc
 
 
 @dataclass

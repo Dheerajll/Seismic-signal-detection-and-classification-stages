@@ -1,4 +1,5 @@
 from pathlib import Path
+import argparse
 import csv
 
 
@@ -48,14 +49,21 @@ def format_bands(bands):
 
 
 def main():
-    if not SCREENING_CSV.is_file():
-        raise FileNotFoundError(SCREENING_CSV)
+    parser = argparse.ArgumentParser(description="Build the full-recall detector shortlist")
+    parser.add_argument("--screening-csv", type=Path, default=SCREENING_CSV)
+    parser.add_argument("--output", type=Path, default=OUTPUT_DIR / "synthetic_screening_top5_per_method.csv")
+    args = parser.parse_args()
+    screening_csv = args.screening_csv
+    output_path = args.output
 
-    with SCREENING_CSV.open(newline="") as handle:
+    if not screening_csv.is_file():
+        raise FileNotFoundError(screening_csv)
+
+    with screening_csv.open(newline="") as handle:
         rows = list(csv.DictReader(handle))
 
     if not rows:
-        raise ValueError(f"No screening rows found in {SCREENING_CSV}")
+        raise ValueError(f"No screening rows found in {screening_csv}")
 
     shortlist = []
 
@@ -115,8 +123,7 @@ def main():
                 }
             )
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    output_path = OUTPUT_DIR / "synthetic_screening_top5_per_method.csv"
+    output_path.parent.mkdir(parents=True, exist_ok=True)
 
     fields = list(shortlist[0].keys())
     with output_path.open("w", newline="") as handle:

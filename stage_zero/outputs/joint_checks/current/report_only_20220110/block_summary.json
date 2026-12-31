@@ -1,0 +1,10 @@
+{
+  "partition": "report_only",
+  "start_utc": "2022-01-10",
+  "end_utc_exclusive": "2022-01-24",
+  "nominal_s": 1209600.0,
+  "joint_available_s": 1209540.0,
+  "joint_missing_s": 60.0,
+  "availability_percent": 99.99503968253968,
+  "evidence": "header-based"
+}

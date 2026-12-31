@@ -1,47 +1,38 @@
-# Stage 0 — Data and access evidence
+# Stage 0 — Data access and coverage evidence
 
-## Purpose and status
+## Purpose
 
-Stage 0 records what KKN data and response metadata were found, what files were retrieved, and where simultaneous three-component coverage is present. The owner approved scoped Gate 0 closure under D-012. The block inventory remains provisional: the selected calibration and report-only blocks have header-based checks, while complete continuous archive coverage and full 2026 coverage remain unverified.
+Stage 0 records the NK.KKN waveform requests, response metadata, local source files, and simultaneous three-component coverage for nine calibration and nine report-only windows. It is a data/provenance stage. The CSV coverage is header-based; it does not certify waveform quality.
 
-## Flow
+## Inputs
 
-```mermaid
-flowchart TD
-    A[Select block/date requests] --> B[Probe and retrieve MiniSEED / StationXML]
-    B --> C[Save source paths, hashes, and metadata]
-    C --> D[Inspect MiniSEED headers by channel]
-    D --> E[Calculate per-channel and joint 3C coverage and gaps]
-    E --> F[Consolidate block summaries]
-    F --> G[Build Stage 0 evidence package]
-    G --> H[Stage 1: guarded response-correction feasibility]
-```
+- `response/cal_block_1/` through `cal_block_9/`: 14 daily MiniSEED files per calibration block.
+- `response/report_only_block_1/` through `report_only_block_9/`: 14 daily MiniSEED files per report-only block. Report-only files remain held out from tuning.
+- `response/kkn_all_response_epochs.xml` and `response/kkn_stage0_response.xml`: saved response metadata. `inputs/joint_batch.csv` is the reconciled 18-block map. `inputs/joint_batch_legacy_16.csv` preserves the old 16-entry plan for provenance only; do not run it.
+- `response/coverage_probe_*/`: saved service-probe records used by the existing manifest.
 
-## Important inputs and outputs
+The clean project includes the canonical current blocks, not superseded copies under the source archive.
 
-- `response/` contains the saved calibration and report-only MiniSEED, coverage-probe results, and KKN StationXML. These are source data and evidence; preserve them. Report-only data stays protected from tuning.
-- `response/report_only_block_3/` and `response/report_only_block_8/` are the replacement copies for the 2023-08 and 2025-02 report-only blocks. The older copies were preserved at `archive/replaced_report_only_blocks/report_only_block_3_superseded/` and `report_only_block_8_superseded/`. `archive/replaced_report_only_blocks/replacement_manifest.csv` records SHA-256 hashes for the promoted 28 MiniSEED files.
-- `joint_batch.csv` lists a historical batch request set.
-- `outputs/` contains coverage, gaps, response epoch checks, source/response records, and per-block joint coverage checks.
-- `stage_zero_artifacts/` is a packaged snapshot of selected Stage 0 evidence. Its README and evaluation-scope text describe the package when it was assembled; newer project decisions are recorded in project memory.
+## Execution order and scripts
 
-## Script roles
+Run commands from `stage_zero/`. The canonical order for current coverage is:
 
-The Stage 0 Python scripts are in this folder's root:
+1. `python3 scripts/run_joint_batch.py` — validates that `inputs/joint_batch.csv` has exactly 18 blocks (9 calibration and 9 report-only), each pattern matches 14 daily files, and exports headers into a new `outputs/joint_checks/current/` folder. It refuses to reuse an existing output root. For a fresh rerun, pass a new suffix, for example `--output-root outputs/joint_checks/current_rerun_1`.
+2. `python3 scripts/consolidate_joint.py` — verifies all 18 exports and writes `outputs/joint_checks/current/consolidated/blocks_summary.csv` and `partition_summary.csv`. For the example rerun, pass `--root outputs/joint_checks/current_rerun_1 --output outputs/joint_checks/current_rerun_1/consolidated`.
+3. Run `python3 scripts/build_manifest.py`, `python3 scripts/build_coverage.py`, `python3 scripts/build_sources.py`, `python3 scripts/build_responses.py`, `python3 scripts/check_response_epochs.py`, `python3 scripts/compare_response_functions.py`, and `python3 scripts/build_data_facts.py` as needed for the supplementary Stage 0 provenance summaries. `scripts/add_metadata_manifest.py` appends metadata for source files to the manifest. These older report builders have their own existing-output guards and expect their documented prerequisite files.
 
-- Retrieval and access: `kkn_coverage_probe.py`, `download_waveforms.py`, `kkn_response_check.py`, `kkn_response_reading.py`.
-- Coverage and response checks: `export_joint_block.py`, `joint_usable_time.py`, `run_joint_batch.py`, `consolidate_joint.py`, `build_coverage.py`, `check_response_epochs.py`, `compare_response_functions.py`.
-- Evidence assembly: `build_manifest.py`, `build_sources.py`, `build_responses.py`, `add_metadata_manifest.py`, `build_data_facts.py`, and `stage_zero_artifacts/evidence/build_stage_zero_package.py`.
-- `test_time_protection.py` supplies time-window guard logic used downstream.
+For acquisition from scratch, `scripts/kkn_coverage_probe.py` probes availability and `scripts/download_waveforms.py` retrieves files from EarthScope. These require network access and their command-line/configuration details should be reviewed before a new acquisition. The included data make network access unnecessary for the downstream stages.
 
-## Reproducibility note
+The old 16-row plan is preserved as `inputs/joint_batch_legacy_16.csv`; pre-migration joint outputs remain historical evidence. They are not the current coverage source. The canonical current summaries live under `outputs/joint_checks/current/`; downstream time guards read its `consolidated/blocks_summary.csv`.
 
-The current `run_joint_batch.py` expects 16 rows in `joint_batch.csv`, while `consolidate_joint.py` expects nine calibration and nine report-only block folders. The existing output has those 18 folders. Treat the batch runner as historical until its input list and existing outputs are reconciled; it also refuses to overwrite an existing block folder.
+## Outputs
 
-## Downstream handoff
+- `outputs/manifest.tsv`, `coverage.csv`, `gaps.csv`, `sources.tsv`, `responses.json`, `response_epoch_checks.csv`, `response_function_comparison.csv`, and `data_facts.md`.
+- `outputs/joint_checks/`: per-block coverage, gap, and provenance files plus consolidated summaries.
+- `stage_zero_artifacts/`: saved evidence package and its checksums.
 
-Stage 1 uses the KKN response metadata and only approved calibration waveforms through its time-protection guard. Stage 2 uses the guarded loader and Stage 1 correction settings. Stage 0 coverage is header-based and does not certify waveform quality or response stability.
+Scripts that create files exclusively or refuse to overwrite existing folders require a fresh output location for a rerun. Preserve the included historical evidence before regenerating.
 
-## Archive guide
+## Handoff
 
-`archive/` holds superseded or historical material. The two superseded report-only block folders are retained for provenance and are not the canonical block inputs. Coverage probes remain under `response/` because they are the direct data-availability evidence.
+Stage 1 uses the response inventory, calibration-window source files, and consolidated block table for its time guard. Stage 2 uses the same Stage 0 KKN data and response inventory via Stage 1's guard/correction workflow. Stage 0 does not authorize Stage 2 tuning on report-only data.

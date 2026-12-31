@@ -13,7 +13,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 # Reuse the same preparation and injection code as the paired local
 # injection experiment.
 import recording_preparation as prep
-import test_paired_local_injection_grid as injection
+import run_paired_local_injection_grid as injection
 
 
 CHANNELS = ("BHZ", "BHN", "BHE")

@@ -2,7 +2,7 @@ from datetime import timedelta
 from pathlib import Path
 import numpy as np
 from obspy import read, UTCDateTime
-from test_time_protection import check_window
+from time_protection import check_window
 
 
 def load_calibration_window(

@@ -39,7 +39,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 
 # Reuse the same preparation, template, schedule, and injection functions
 # from the previous grid script so the plotted day matches that experiment.
-import test_paired_local_injection_grid as grid
+import run_paired_local_injection_grid as grid
 
 
 def read_rows(path):

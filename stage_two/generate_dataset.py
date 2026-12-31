@@ -791,8 +791,7 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--pilot", action="store_true", help="6-recording pilot")
     g.add_argument("--full", action="store_true", help="all 48 recordings")
-    ap.add_argument("--root", default=os.path.dirname(os.path.dirname(
-        os.path.abspath(__file__))), help="output root (synthetic_screening/)")
+    ap.add_argument("--root", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "synthetic_screening_v2"), help="output root (synthetic_screening_v2/)")
     args = ap.parse_args()
 
     plan = build_plan()
