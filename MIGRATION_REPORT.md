@@ -2,14 +2,14 @@
 
 ## Scope and source map
 
-The clean copy was made from `/Users/dheeraj/Major project/Project stages/{stage_zero,stage_one,stage_two}`. The source directories were not modified. No `stage_three/` exists in the inspected tree. The project notes call the existing roots Stage 0, Stage 1, and Stage 2; Stage 2 remains one-day detector development rather than a completed cross-block validation.
+The active copy at `/Users/dheeraj/Major project/Project stages/` was migrated from the prior three-root tree. The owner moved the former tree to a backup location that has not been recorded. This directory is now the canonical working copy. No `stage_three/` exists in the inspected tree. The project notes call the existing roots Stage 0, Stage 1, and Stage 2; Stage 2 remains one-day detector development rather than a completed cross-block validation.
 
 The clean tree keeps canonical Stage 0 calibration and report-only blocks, saved StationXML and evidence; Stage 1's config, final Filter C pilot artifacts and the guard/correction scripts; and Stage 2's synthetic inputs, current detector/preparation/injection workflows and all already saved outputs. Historical outputs were retained as evidence, including some whose exact script/run provenance is unresolved. Superseded raw report-only copies and `archive/` directories were not copied. Stage 0 current coverage was regenerated and verified as reported below; the other saved outputs were retained.
 
 ## Final top-level structure
 
 ```text
-project_stages_clean/
+Project stages/ (active working copy)
 ├── README.md
 ├── REQUIREMENTS.txt
 ├── MIGRATION_REPORT.md

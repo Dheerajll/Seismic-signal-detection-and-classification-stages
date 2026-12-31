@@ -1,6 +1,6 @@
-# NK.KKN Slope Collapse Research Pipeline (clean migration)
+# NK.KKN Slope Collapse Research Pipeline
 
-This directory is a curated, non-destructive copy of the three existing research roots: Stage 0 (data access and coverage evidence), Stage 1 (instrument correction feasibility), and Stage 2 (synthetic screening and one-day detector development). The originals remain in their original locations. There is no `stage_three/` in the inspected source tree, so this migration does not create or claim a completed Stage 3.
+This `Project stages/` directory is now the active working copy for Stage 0 (data access and coverage evidence), Stage 1 (instrument correction feasibility), and Stage 2 (synthetic screening and one-day detector development). The owner moved the former stage tree elsewhere as a backup; its location is not recorded here. Use only this active copy for future runs unless you explicitly choose to compare with the backup. There is no separate `stage_three/` in this project.
 
 Stage 2 is still a development stage. Its accepted detector settings are a working baseline supported by one day of synthetic injections, not a final cross-block validation. Read [MIGRATION_REPORT.md](MIGRATION_REPORT.md) for the retained/excluded map, verification limits, and unresolved issues.
 
@@ -10,7 +10,7 @@ Stage 2 is still a development stage. Its accepted detector settings are a worki
 - `stage_one/` — guarded response correction, the Filter C pilot, and its saved provenance.
 - `stage_two/` — synthetic templates, detector methods, one-day injection workflow, and prior outputs.
 - `REQUIREMENTS.txt` — direct Python packages observed in the owner's environment.
-- `migration_manifest.csv` — SHA-256 and source-to-destination map for migrated files.
+- `migration_manifest.csv` — SHA-256 and source-to-active-project map for migrated files.
 
 ## Environment
 
@@ -26,4 +26,4 @@ The present Stage 0 batch list does not match the currently saved 18 block expor
 
 ## Research memory (`slope-kb 2`)
 
-The separate `slope-kb 2` folder is a supplementary decision/evidence log. It is not imported by scripts and is not required to run this project. On the owner's machine it is at `../../documentation/slope-kb 2/` relative to this `project_stages_clean/` directory; that machine-specific location is not a portable runtime dependency. The memory remains in its existing structure and was not copied or modified by this migration. Consult it for approvals, data partitions, selected working settings, and interpretation context.
+The separate `slope-kb 2` folder is a supplementary decision/evidence log. It is not imported by scripts and is not required to run this project. On the owner's machine it is at `../../documentation/slope-kb 2/` relative to this `Project stages/` directory; that machine-specific location is not a portable runtime dependency. The memory remains in its existing structure and was not copied or modified by this migration. Consult it for approvals, data partitions, selected working settings, and interpretation context.
